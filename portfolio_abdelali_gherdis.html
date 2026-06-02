@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdelali Gherdis | Network & Cloud Engineer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    line-height:1.6;
+}
+
+header{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    font-size:4rem;
+    color:#38bdf8;
+}
+
+header h2{
+    font-size:1.5rem;
+    margin-top:10px;
+    color:#cbd5e1;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:12px 25px;
+    background:#38bdf8;
+    color:#0f172a;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    font-size:2rem;
+    color:#38bdf8;
+    margin-bottom:30px;
+}
+
+.about{
+    background:#111827;
+    border-radius:15px;
+    padding:30px;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+}
+
+.skill{
+    background:#1e293b;
+    padding:15px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.timeline{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.card{
+    background:#111827;
+    padding:25px;
+    border-radius:15px;
+}
+
+.card h3{
+    color:#38bdf8;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.project{
+    background:#111827;
+    padding:20px;
+    border-radius:15px;
+}
+
+footer{
+    text-align:center;
+    padding:50px;
+    background:#111827;
+}
+
+.contact a{
+    color:#38bdf8;
+    text-decoration:none;
+}
+
+@media(max-width:768px){
+header h1{
+font-size:2.5rem;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Abdelali GHERDIS</h1>
+<h2>Network & Cloud Engineer</h2>
+
+<p style="margin-top:20px;max-width:700px;">
+Master en Réseaux et Systèmes Distribués (USTHB).
+Passionné par les réseaux, le cloud computing,
+l'administration systèmes et la virtualisation.
+</p>
+
+<a href="#contact" class="btn">Me Contacter</a>
+</header>
+
+<section>
+<h2 class="section-title">À propos</h2>
+
+<div class="about">
+Je suis diplômé d'un Master 2 en Réseaux et Systèmes Distribués.
+J'ai travaillé sur des projets Cloud Azure, SDN, QoS,
+administration Windows Server, Linux et développement Web.
+Je cherche à contribuer à des projets innovants dans les domaines
+des réseaux, du cloud et des infrastructures IT.
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Compétences</h2>
+
+<div class="skills">
+
+<div class="skill">Azure Cloud</div>
+<div class="skill">Windows Server</div>
+<div class="skill">Linux</div>
+<div class="skill">VLAN</div>
+<div class="skill">OSPF</div>
+<div class="skill">BGP</div>
+<div class="skill">pfSense</div>
+<div class="skill">Hyper-V</div>
+<div class="skill">Proxmox</div>
+<div class="skill">Python</div>
+<div class="skill">Bash</div>
+<div class="skill">SQL</div>
+<div class="skill">Vue.js</div>
+<div class="skill">Node.js</div>
+<div class="skill">Git</div>
+
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Expériences</h2>
+
+<div class="timeline">
+
+<div class="card">
+<h3>Consultant Développement Web - GELOGIS / Ooredoo</h3>
+<p>Août 2025 - Janvier 2026</p>
+<p>
+Développement et maintenance d'applications web
+avec Vue.js et Node.js.
+Automatisation, traitement et analyse de données.
+</p>
+</div>
+
+<div class="card">
+<h3>Ingénieur Réseaux & Télécoms - CTTP</h3>
+<p>Juin 2025 - Juillet 2025</p>
+<p>
+Administration Windows Server,
+gestion pfSense,
+configuration VLAN,
+supervision réseau.
+</p>
+</div>
+
+<div class="card">
+<h3>Stage - Algérie Télécom</h3>
+<p>Janvier 2024 - Juin 2024</p>
+<p>
+Projet Cloud Azure :
+virtualisation, Azure AD,
+gestion et sécurisation des données.
+</p>
+</div>
+
+<div class="card">
+<h3>Stage - ENTV</h3>
+<p>Janvier 2022 - Juin 2022</p>
+<p>
+Projet SDN :
+priorisation QoS,
+monitoring réseau,
+contrôleur SDN.
+</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Projets</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>Cloud Azure</h3>
+<p>
+Déploiement d'une solution Cloud Microsoft Azure
+pour la gestion et la sécurisation des données.
+</p>
+</div>
+
+<div class="project">
+<h3>Contrôleur SDN</h3>
+<p>
+Mise en place d'une solution de priorisation
+et monitoring QoS via SDN.
+</p>
+</div>
+
+<div class="project">
+<h3>Architecture Réseau</h3>
+<p>
+Migration d'un réseau Bus vers une architecture
+en étoile avec VLAN, QoS et pfSense.
+</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Formation</h2>
+
+<div class="card">
+<h3>Master Réseaux et Systèmes Distribués</h3>
+<p>USTHB - 2022 à 2024</p>
+</div>
+
+<br>
+
+<div class="card">
+<h3>Licence Télécommunications et Réseaux</h3>
+<p>USTHB - 2019 à 2022</p>
+</div>
+
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact</h2>
+
+<div class="card contact">
+<p>Email : <a href="mailto:ghsabdelali@gmail.com">ghsabdelali@gmail.com</a></p>
+
+<p>Téléphone : +213 699 73 81 93</p>
+
+<p>LinkedIn :
+<a href="https://www.linkedin.com/in/abdelali-gherdis-995267204" target="_blank">
+Voir le profil
+</a>
+</p>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Abdelali GHERDIS - Portfolio</p>
+</footer>
+
+</body>
+</html>
